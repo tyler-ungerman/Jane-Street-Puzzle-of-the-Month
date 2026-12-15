@@ -1,0 +1,290 @@
+{
+  "🐷": {
+    "N": [
+      "SW",
+      "S"
+    ],
+    "E": [
+      "Ø",
+      "U"
+    ],
+    "S": [
+      "V",
+      "V"
+    ],
+    "W": [
+      "T",
+      "T"
+    ]
+  },
+  "🧭": {
+    "N": [
+      "EHNORT",
+      "NORTH"
+    ],
+    "E": [
+      "AST",
+      "EAST"
+    ],
+    "S": [
+      "HOSTU",
+      "SOUTH"
+    ],
+    "W": [
+      "ESTW",
+      "WEST"
+    ]
+  },
+  "⚽": {
+    "N": [
+      "EEIMSS",
+      "MESSI"
+    ],
+    "E": [
+      "AIX",
+      "XAVI"
+    ],
+    "S": [
+      "BEQSSTUU",
+      "BUSQUETS"
+    ],
+    "W": [
+      "AEIINST",
+      "INIESTA"
+    ]
+  },
+  "🎮": {
+    "N": [
+      "AEGILNRST",
+      "TRIANGLE"
+    ],
+    "E": [
+      "CCILR",
+      "CIRCLE"
+    ],
+    "S": [
+      "CORSS",
+      "CROSS"
+    ],
+    "W": [
+      "AEQRSU",
+      "SQUARE"
+    ]
+  },
+  "🧐": {
+    "N": [
+      "AEEFGIKNPRRR",
+      "FREEPARKING"
+    ],
+    "E": [
+      "AGIJLOOT",
+      "GOTOJAIL"
+    ],
+    "S": [
+      "GO",
+      "GO"
+    ],
+    "W": [
+      "AIIIIJJLNSSTTUV",
+      "JAILJUSTVISITING"
+    ]
+  },
+  "⚾": {
+    "N": [
+      "CDENOOS",
+      "SECOND"
+    ],
+    "E": [
+      "FIRST",
+      "FIRST"
+    ],
+    "S": [
+      "EHMO",
+      "HOME"
+    ],
+    "W": [
+      "DIRT",
+      "THIRD"
+    ]
+  },
+  "💻": {
+    "N": [
+      "AADERRSUVY",
+      "ADVERSARY"
+    ],
+    "E": [
+      "AABCIILPTY",
+      "CAPABILITY"
+    ],
+    "S": [
+      "CIIMTV",
+      "VICTIM"
+    ],
+    "W": [
+      "ACFINRRRSTTUU",
+      "INFRASTRUCTURE"
+    ]
+  },
+  "🕹️": {
+    "N": [
+      "HPU",
+      "UP"
+    ],
+    "E": [
+      "GHIRT",
+      "RIGHT"
+    ],
+    "S": [
+      "DNOW",
+      "DOWN"
+    ],
+    "W": [
+      "EFL",
+      "LEFT"
+    ]
+  },
+  "🎶": {
+    "N": [
+      "CEINOPRSSUX",
+      "PERCUSSION"
+    ],
+    "E": [
+      "ABBDEELOSSSU",
+      "DOUBLEBASSES"
+    ],
+    "S": [
+      "CCDNOOTU",
+      "CONDUCTOR"
+    ],
+    "W": [
+      "IILNOSV",
+      "VIOLINS"
+    ]
+  },
+  "🕓": {
+    "N": [
+      "EEHLTVW",
+      "TWELVE"
+    ],
+    "E": [
+      "EEHRT",
+      "THREE"
+    ],
+    "S": [
+      "IX",
+      "SIX"
+    ],
+    "W": [
+      "EINN",
+      "NINE"
+    ]
+  },
+  "⛵": {
+    "N": [
+      "ABOW",
+      "BOW"
+    ],
+    "E": [
+      "AABDORRST",
+      "STARBOARD"
+    ],
+    "S": [
+      "ENRT",
+      "STERN"
+    ],
+    "W": [
+      "OPRT",
+      "PORT"
+    ]
+  },
+  "🏜️": {
+    "N": [
+      "GIMNNOWY",
+      "WYOMING"
+    ],
+    "E": [
+      "AAKNSS",
+      "KANSAS"
+    ],
+    "S": [
+      "CEIMNOWX",
+      "NEWMEXICO"
+    ],
+    "W": [
+      "AHTU",
+      "UTAH"
+    ]
+  },
+  "🪷": {
+    "N": [
+      "AAACDEGHHHILMPRS",
+      "HIMACHALPRADESH"
+    ],
+    "E": [
+      "ABEEGLNSTW",
+      "WESTBENGAL"
+    ],
+    "S": [
+      "AADIMNTU",
+      "TAMILNADU"
+    ],
+    "W": [
+      "AAGJRTU",
+      "GUJARAT"
+    ]
+  },
+  "⚠️": {
+    "N": [
+      "EEFIR",
+      "FIRE"
+    ],
+    "E": [
+      "ABIIILNSTTY",
+      "INSTABILITY"
+    ],
+    "S": [
+      "ACEILP",
+      "SPECIAL"
+    ],
+    "W": [
+      "AEHHLT",
+      "HEALTH"
+    ]
+  },
+  "🖼️": {
+    "N": [
+      "AADMNNOT",
+      "MADONNA"
+    ],
+    "E": [
+      "AAAABBIRRST",
+      "SAINTBARBARA"
+    ],
+    "S": [
+      "IPTTU",
+      "PUTTI"
+    ],
+    "W": [
+      "AIINSSSTTUX",
+      "SAINTSIXTUS"
+    ]
+  },
+  "⭐": {
+    "N": [
+      "ACCGRUX",
+      "GACRUX"
+    ],
+    "E": [
+      "AIMMOS",
+      "MIMOSA"
+    ],
+    "S": [
+      "ACRX",
+      "ACRUX"
+    ],
+    "W": [
+      "AIIM",
+      "IMAI"
+    ]
+  }
+}
