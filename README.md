@@ -29,7 +29,8 @@ The solution explores combinatorial reasoning, anagram reconstruction, thematic 
 
 The [solution and accompanying code](./2026/11-pressure-points/) are available, including the original investigation and post-release verification.
 
-<img width="204" height="98" alt="image" src="https://github.com/user-attachments/assets/164e7395-73ac-474b-9221-b2ec156bbff3" />
+<img width="279" height="147" alt="image" src="https://github.com/user-attachments/assets/bd37c3fd-2045-480b-8bdf-0b732569ebff" />
+
 
 ## Approach
 
