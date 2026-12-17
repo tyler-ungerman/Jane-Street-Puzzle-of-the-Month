@@ -19,6 +19,8 @@ This was a particularly interesting puzzle, requiring a combination of historica
 
 The full solution, optimized solver code and detailed research retrospective will be published once Jane Street releases its official solution.
 
+#158
+
 <img width="270" height="146" alt="image" src="https://github.com/user-attachments/assets/9200e8de-602f-4e91-83cd-574693999eaa" />
 
 ## November 2026 — Pressure Points
